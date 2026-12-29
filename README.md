@@ -1,6 +1,6 @@
 # [Keyword tools](index.html)
 
-**Try online** · [Duplicate keyword remover](https://originalweb.github.io/browser-tools/keyword-deduplicator/) · [Repeated phrase finder](https://originalweb.github.io/browser-tools/phrase-counter/)
+[**Browse all 40 tools**](https://superapplets.github.io/) · [Duplicate keyword remover](https://superapplets.github.io/keyword-deduplicator/) · [Repeated phrase finder](https://superapplets.github.io/phrase-counter/)
 
 **Remove duplicates** · **Find repeated phrases**
 
