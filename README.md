@@ -1,5 +1,7 @@
 # [Keyword tools](index.html)
 
+**Try online** · [Duplicate keyword remover](https://originalweb.github.io/browser-tools/keyword-deduplicator/) · [Repeated phrase finder](https://originalweb.github.io/browser-tools/phrase-counter/)
+
 **Remove duplicates** · **Find repeated phrases**
 
 One keyword per line. Ignore case and extra spaces, keeping the first spelling. Phrase counts show how many lines contain each consecutive word pair.
