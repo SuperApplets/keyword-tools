@@ -9,3 +9,11 @@ Open [index.html](index.html) on GitHub, choose **Download raw file**, then open
 The sample produces three unique keywords. The pair “pizza delivery” occurs on four lines because the phrase report includes duplicates.
 
 Built by [Tara Swain](https://github.com/taraswain).
+
+## Development
+
+Open the HTML directly in a modern browser. Run `node checks.mjs` from the repository root with Node 20 or newer. No installation is required. Tests read the actual inline transformation functions from the HTML.
+
+Input is limited to 200,000 characters. Processing is local and the tools do not save input. Use only synthetic samples in bug reports. Include your browser, steps, expected result and actual result.
+
+The tool code is available under the MIT license.
